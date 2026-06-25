@@ -1,0 +1,22 @@
+﻿<Project Sdk="Aspire.AppHost.Sdk/13.4.6">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>81f3dd04-e0f9-4397-9bd4-b8f15bd16b50</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.SqlServer" Version="13.4.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SpaceTodo.AppHost.Shared\SpaceTodo.AppHost.Shared.csproj" IsAspireProjectResource="false" />
+    <ProjectReference Include="..\SpaceTodo.Frontend\SpaceTodo.Frontend.csproj" />
+    <ProjectReference Include="..\SpaceTodo.MigrationRunner\SpaceTodo.MigrationRunner.csproj" />
+    <ProjectReference Include="..\SpaceTodo.Presentation\SpaceTodo.Presentation.csproj" />
+  </ItemGroup>
+
+</Project>

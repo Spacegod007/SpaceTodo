@@ -1,0 +1,11 @@
+﻿@using SpaceTodo.Frontend.Constants
+
+@attribute [Route(PageConstants.TodoCreatePage)]
+
+<EditForm Model="_model" OnValidSubmit="ValidSubmit">
+    <MudTextField Label="Title" @bind-Value="_model.Title"></MudTextField>
+
+    <MudButton ButtonType="ButtonType.Submit">Submit</MudButton>
+</EditForm>
+
+

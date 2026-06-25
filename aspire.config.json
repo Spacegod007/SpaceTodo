@@ -1,0 +1,5 @@
+{
+  "appHost": {
+    "path": "SpaceTodo.AppHost/SpaceTodo.AppHost.csproj"
+  }
+}

@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/Api-Client/">
+    <Project Path="SpaceTodo.Client/SpaceTodo.Client.csproj" Id="c5d2e64d-98c5-4284-8c50-839050025a21" />
+  </Folder>
+  <Folder Name="/Api/" />
+  <Folder Name="/Api/Application/">
+    <Project Path="SpaceTodo.Application/SpaceTodo.Application.csproj" />
+  </Folder>
+  <Folder Name="/Api/Domain/">
+    <Project Path="SpaceTodo.Domain/SpaceTodo.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Api/Infrastructure/">
+    <Project Path="SpaceTodo.Infrastructure/SpaceTodo.Infrastructure.csproj" />
+    <Project Path="SpaceTodo.MigrationRunner/SpaceTodo.MigrationRunner.csproj" Id="a49908a2-342f-40e6-90c1-63ce92bcac5a" />
+  </Folder>
+  <Folder Name="/Api/Presentation/">
+    <Project Path="SpaceTodo.Contracts/SpaceTodo.Contracts.csproj" />
+    <Project Path="SpaceTodo.Presentation/SpaceTodo.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/Aspire/">
+    <Project Path="SpaceTodo.AppHost.Shared/SpaceTodo.AppHost.Shared.csproj" Id="cd31c45d-2189-41b1-9615-86f991efb06e" />
+    <Project Path="SpaceTodo.AppHost/SpaceTodo.AppHost.csproj" />
+    <Project Path="SpaceTodo.ServiceDefaults/SpaceTodo.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/Front/" />
+  <Folder Name="/Front/Application/">
+    <Project Path="SpaceTodo.Frontend.Application/SpaceTodo.Frontend.Application.csproj" Id="42f6313d-a5e8-45ae-85c0-3b77fd0304cd" />
+  </Folder>
+  <Folder Name="/Front/Blazor/">
+    <Project Path="SpaceTodo.Frontend/SpaceTodo.Frontend.csproj" />
+  </Folder>
+</Solution>

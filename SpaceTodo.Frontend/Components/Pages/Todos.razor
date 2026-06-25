@@ -1,0 +1,24 @@
+﻿@using SpaceTodo.Frontend.Constants
+
+@attribute [Route(PageConstants.TodoPage)]
+
+<div class="d-flex justify-end">
+    <MudButton Href="@PageConstants.TodoCreatePage">Create</MudButton>
+</div>
+
+<MudTable Items="_todoItems" Hover="true" Breakpoint="Breakpoint.Md" MultiSelection="false">
+    <HeaderContent>
+        <MudTh>Id</MudTh>
+        <MudTh>Title</MudTh>
+        <MudTh>Is completed</MudTh>
+        <MudTh>Action</MudTh>
+    </HeaderContent>
+    <RowTemplate>
+        <MudTd DataLabel="Id">@context.Id</MudTd>
+        <MudTd DataLabel="Title">@context.Title</MudTd>
+        <MudTd DataLabel="Is completed">@context.IsCompleted</MudTd>
+        <MudTd DataLabel="Action">
+            <MudIconButton Icon="@Icons.Material.Filled.Edit" OnClick="@(() => Edit(context.Id))"></MudIconButton>
+        </MudTd>
+    </RowTemplate>
+</MudTable>
